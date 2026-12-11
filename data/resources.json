@@ -1,0 +1,1140 @@
+[
+  {
+    "id": "R001",
+    "title": "Python Fundamentals for Data Science",
+    "category": "Python",
+    "level": "Beginner",
+    "skills": [
+      "Python",
+      "programming"
+    ],
+    "description": "Learn Python syntax, variables, control flow, functions, collections, file handling and debugging with hands-on exercises.",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "id": "R002",
+    "title": "Intermediate Python Practice",
+    "category": "Python",
+    "level": "Intermediate",
+    "skills": [
+      "Python",
+      "programming"
+    ],
+    "description": "Practice comprehensions, iterators, generators, decorators, exceptions, modules and maintainable Python code.",
+    "url": "https://realpython.com/"
+  },
+  {
+    "id": "R003",
+    "title": "Python Data Structures and Algorithms",
+    "category": "Python",
+    "level": "Intermediate",
+    "skills": [
+      "Python",
+      "DSA",
+      "coding interviews"
+    ],
+    "description": "Study arrays, strings, hash maps, stacks, queues, trees, sorting, searching and complexity for technical interviews.",
+    "url": "https://www.geeksforgeeks.org/"
+  },
+  {
+    "id": "R004",
+    "title": "SQL for Data Analysis",
+    "category": "SQL",
+    "level": "Beginner",
+    "skills": [
+      "SQL",
+      "data analysis"
+    ],
+    "description": "Learn SELECT, filtering, grouping, joins, aggregations and analytical queries using relational databases.",
+    "url": "https://sqlbolt.com/"
+  },
+  {
+    "id": "R005",
+    "title": "Advanced SQL Interview Patterns",
+    "category": "SQL",
+    "level": "Advanced",
+    "skills": [
+      "SQL",
+      "interviews",
+      "data analysis"
+    ],
+    "description": "Practice window functions, CTEs, query optimization, cohort analysis, ranking, gaps and islands and complex joins.",
+    "url": "https://mode.com/sql-tutorial/"
+  },
+  {
+    "id": "R006",
+    "title": "Relational Database Concepts",
+    "category": "SQL",
+    "level": "Beginner",
+    "skills": [
+      "SQL",
+      "databases"
+    ],
+    "description": "Understand tables, keys, normalization, indexes, transactions and relational database design.",
+    "url": "https://www.postgresql.org/docs/"
+  },
+  {
+    "id": "R007",
+    "title": "Machine Learning Foundations",
+    "category": "Machine Learning",
+    "level": "Beginner",
+    "skills": [
+      "Machine Learning",
+      "statistics"
+    ],
+    "description": "Understand supervised and unsupervised learning, train-test splits, overfitting, evaluation metrics and model workflows.",
+    "url": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "id": "R008",
+    "title": "Supervised Learning Interview Guide",
+    "category": "Machine Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Machine Learning",
+      "interviews"
+    ],
+    "description": "Prepare for regression, classification, decision trees, random forests, boosting, SVMs, model evaluation and feature engineering.",
+    "url": "https://developers.google.com/machine-learning"
+  },
+  {
+    "id": "R009",
+    "title": "Unsupervised Learning and Clustering",
+    "category": "Machine Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Machine Learning",
+      "clustering"
+    ],
+    "description": "Study k-means, hierarchical clustering, DBSCAN, dimensionality reduction and practical use cases.",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html"
+  },
+  {
+    "id": "R010",
+    "title": "Deep Learning Fundamentals",
+    "category": "Deep Learning",
+    "level": "Advanced",
+    "skills": [
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "description": "Learn neural networks, backpropagation, optimizers, regularization, CNNs and sequence models.",
+    "url": "https://pytorch.org/tutorials/"
+  },
+  {
+    "id": "R011",
+    "title": "Statistics for Data Science",
+    "category": "Statistics",
+    "level": "Beginner",
+    "skills": [
+      "Statistics",
+      "probability"
+    ],
+    "description": "Review probability, distributions, sampling, confidence intervals, hypothesis testing and statistical significance.",
+    "url": "https://www.openintro.org/book/os/"
+  },
+  {
+    "id": "R012",
+    "title": "Probability Interview Problems",
+    "category": "Statistics",
+    "level": "Intermediate",
+    "skills": [
+      "Statistics",
+      "probability",
+      "interviews"
+    ],
+    "description": "Practice conditional probability, Bayes theorem, expectation, variance and common probability puzzles.",
+    "url": "https://www.khanacademy.org/math/statistics-probability"
+  },
+  {
+    "id": "R013",
+    "title": "Data Science Case Studies",
+    "category": "Data Science",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "case studies"
+    ],
+    "description": "Work through analytical problems: framing, cleaning, exploratory analysis, feature creation and communicating insights.",
+    "url": "https://www.kaggle.com/"
+  },
+  {
+    "id": "R014",
+    "title": "Exploratory Data Analysis",
+    "category": "Data Science",
+    "level": "Beginner",
+    "skills": [
+      "Data Science",
+      "Python",
+      "statistics"
+    ],
+    "description": "Inspect datasets, handle missing values, detect outliers, visualize distributions and identify relationships.",
+    "url": "https://pandas.pydata.org/docs/getting_started/"
+  },
+  {
+    "id": "R015",
+    "title": "Feature Engineering Handbook",
+    "category": "Machine Learning",
+    "level": "Advanced",
+    "skills": [
+      "Machine Learning",
+      "feature engineering"
+    ],
+    "description": "Explore encoding, scaling, transformations, leakage prevention, feature selection and validation strategies.",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html"
+  },
+  {
+    "id": "R016",
+    "title": "Model Evaluation and Validation",
+    "category": "Machine Learning",
+    "level": "Advanced",
+    "skills": [
+      "Machine Learning",
+      "model evaluation"
+    ],
+    "description": "Compare precision, recall, F1, ROC-AUC, cross-validation, calibration and imbalanced-class strategies.",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+  },
+  {
+    "id": "R017",
+    "title": "Data Science Portfolio Projects",
+    "category": "Projects",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "projects",
+      "portfolio"
+    ],
+    "description": "Build portfolio projects demonstrating problem framing, reproducible notebooks, clean code, model evaluation and business communication.",
+    "url": "https://www.kaggle.com/"
+  },
+  {
+    "id": "R018",
+    "title": "Machine Learning System Design",
+    "category": "System Design",
+    "level": "Advanced",
+    "skills": [
+      "Machine Learning",
+      "system design",
+      "interviews"
+    ],
+    "description": "Prepare for ML system design interviews covering data pipelines, feature stores, training, serving, monitoring and trade-offs.",
+    "url": "https://developers.google.com/machine-learning"
+  },
+  {
+    "id": "R019",
+    "title": "Data Scientist Interview Questions",
+    "category": "Interview Preparation",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "interviews"
+    ],
+    "description": "Review interview themes across statistics, SQL, Python, experimentation, machine learning and product sense.",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "id": "R020",
+    "title": "Behavioral Interview Preparation",
+    "category": "Interview Preparation",
+    "level": "Beginner",
+    "skills": [
+      "interviews",
+      "communication"
+    ],
+    "description": "Structure experience-based answers using STAR and prepare examples of teamwork, conflict, ownership and learning.",
+    "url": "https://www.themuse.com/advice/behavioral-interview-questions-answers-examples"
+  },
+  {
+    "id": "R021",
+    "title": "A/B Testing and Experimentation",
+    "category": "Statistics",
+    "level": "Advanced",
+    "skills": [
+      "Statistics",
+      "experimentation",
+      "Data Science"
+    ],
+    "description": "Understand experiment design, hypotheses, power, sample size, p-values, confidence intervals and interpretation.",
+    "url": "https://www.evanmiller.org/ab-testing/"
+  },
+  {
+    "id": "R022",
+    "title": "Pandas Data Manipulation",
+    "category": "Python",
+    "level": "Intermediate",
+    "skills": [
+      "Python",
+      "pandas",
+      "data analysis"
+    ],
+    "description": "Practice filtering, grouping, merging, reshaping, missing-data handling and efficient tabular transformations.",
+    "url": "https://pandas.pydata.org/docs/user_guide/"
+  },
+  {
+    "id": "R023",
+    "title": "NumPy for Numerical Computing",
+    "category": "Python",
+    "level": "Beginner",
+    "skills": [
+      "Python",
+      "NumPy"
+    ],
+    "description": "Learn arrays, vectorization, broadcasting, indexing and numerical operations used in data science.",
+    "url": "https://numpy.org/learn/"
+  },
+  {
+    "id": "R024",
+    "title": "Data Visualization Principles",
+    "category": "Data Science",
+    "level": "Beginner",
+    "skills": [
+      "Data Science",
+      "visualization"
+    ],
+    "description": "Choose appropriate charts, communicate uncertainty and create clear analytical narratives.",
+    "url": "https://clauswilke.com/dataviz/"
+  },
+  {
+    "id": "R025",
+    "title": "Natural Language Processing Basics",
+    "category": "NLP",
+    "level": "Intermediate",
+    "skills": [
+      "NLP",
+      "Machine Learning"
+    ],
+    "description": "Study tokenization, text representation, embeddings, classification and semantic similarity.",
+    "url": "https://huggingface.co/learn/nlp-course"
+  },
+  {
+    "id": "R026",
+    "title": "SQL Query Optimization",
+    "category": "SQL",
+    "level": "Advanced",
+    "skills": [
+      "SQL",
+      "databases",
+      "performance"
+    ],
+    "description": "Understand query plans, indexes, join strategies, partitioning and performance tuning.",
+    "url": "https://www.postgresql.org/docs/current/performance-tips.html"
+  },
+  {
+    "id": "R027",
+    "title": "PyTorch Practical Tutorials",
+    "category": "Deep Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Deep Learning",
+      "Python"
+    ],
+    "description": "Build neural networks with tensors, datasets, data loaders, training loops and evaluation.",
+    "url": "https://pytorch.org/tutorials/"
+  },
+  {
+    "id": "R028",
+    "title": "Cloud and Data Engineering Basics",
+    "category": "Data Engineering",
+    "level": "Intermediate",
+    "skills": [
+      "Data Engineering",
+      "SQL",
+      "Python"
+    ],
+    "description": "Explore batch pipelines, orchestration, storage, data quality, distributed processing and cloud data platforms.",
+    "url": "https://learn.microsoft.com/en-us/training/"
+  },
+  {
+    "id": "R029",
+    "title": "Resume and LinkedIn for Data Roles",
+    "category": "Career Preparation",
+    "level": "Beginner",
+    "skills": [
+      "career",
+      "resume",
+      "interviews"
+    ],
+    "description": "Translate projects and skills into measurable resume bullets and align a professional profile to data roles.",
+    "url": "https://www.linkedin.com/learning/"
+  },
+  {
+    "id": "R030",
+    "title": "Mock Data Science Interview Practice",
+    "category": "Interview Preparation",
+    "level": "Advanced",
+    "skills": [
+      "Data Science",
+      "interviews",
+      "Machine Learning",
+      "SQL"
+    ],
+    "description": "Simulate technical interview rounds spanning coding, SQL, statistics, machine learning, case studies and communication.",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "id": "R031",
+    "title": "Aptitude: Quantitative Ability Practice",
+    "category": "Aptitude",
+    "level": "Beginner",
+    "skills": [
+      "aptitude",
+      "quantitative aptitude",
+      "arithmetic"
+    ],
+    "description": "Practice percentages, ratios, averages, profit and loss, time and work, speed and distance and number systems for placement aptitude tests.",
+    "url": "https://www.indiabix.com/aptitude/questions-and-answers/",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R032",
+    "title": "Logical Reasoning Practice for Placements",
+    "category": "Logical Reasoning",
+    "level": "Beginner",
+    "skills": [
+      "logical reasoning",
+      "aptitude",
+      "puzzles"
+    ],
+    "description": "Practice series, arrangements, syllogisms, coding-decoding, blood relations, directions and analytical reasoning questions commonly used in placement assessments.",
+    "url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R033",
+    "title": "Verbal Ability and English Practice",
+    "category": "Verbal Ability",
+    "level": "Beginner",
+    "skills": [
+      "verbal ability",
+      "english",
+      "communication"
+    ],
+    "description": "Practice reading comprehension, sentence correction, vocabulary, para jumbles and grammar for campus placement assessments.",
+    "url": "https://www.indiabix.com/verbal-ability/questions-and-answers/",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R034",
+    "title": "HackerRank SQL Practice",
+    "category": "SQL",
+    "level": "Beginner",
+    "skills": [
+      "SQL",
+      "coding practice",
+      "queries"
+    ],
+    "description": "Solve hands-on SQL challenges covering select queries, filtering, aggregation, joins and database querying.",
+    "url": "https://www.hackerrank.com/domains/sql",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R035",
+    "title": "DataLemur SQL Interview Questions",
+    "category": "SQL",
+    "level": "Intermediate",
+    "skills": [
+      "SQL",
+      "interviews",
+      "analytics"
+    ],
+    "description": "Practice SQL interview problems involving joins, aggregations, window functions, CTEs and business-oriented analytical questions.",
+    "url": "https://datalemur.com/questions",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R036",
+    "title": "SQLZoo Interactive SQL Tutorial",
+    "category": "SQL",
+    "level": "Beginner",
+    "skills": [
+      "SQL",
+      "database querying"
+    ],
+    "description": "Learn SQL through interactive exercises covering SELECT, joins, aggregation, nested queries and window functions.",
+    "url": "https://sqlzoo.net/wiki/SQL_Tutorial",
+    "resource_type": "Interactive Tutorial",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R037",
+    "title": "LeetCode Database Problems",
+    "category": "SQL",
+    "level": "Advanced",
+    "skills": [
+      "SQL",
+      "database",
+      "interviews"
+    ],
+    "description": "Practice challenging database interview problems that test query construction, joins, aggregation, ranking and analytical reasoning.",
+    "url": "https://leetcode.com/problemset/database/",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R038",
+    "title": "Python Exercises on HackerRank",
+    "category": "Python",
+    "level": "Beginner",
+    "skills": [
+      "Python",
+      "coding practice"
+    ],
+    "description": "Build Python programming fluency through practice problems on basic types, collections, strings, functions, classes and problem solving.",
+    "url": "https://www.hackerrank.com/domains/python",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R039",
+    "title": "Python Interview Questions and Practice",
+    "category": "Python",
+    "level": "Advanced",
+    "skills": [
+      "Python",
+      "interviews",
+      "programming"
+    ],
+    "description": "Prepare for Python technical interviews with problems involving language behavior, data structures, algorithms, object-oriented programming and code quality.",
+    "url": "https://realpython.com/quizzes/",
+    "resource_type": "Practice",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R040",
+    "title": "Google Machine Learning Crash Course",
+    "category": "Machine Learning",
+    "level": "Beginner",
+    "skills": [
+      "Machine Learning",
+      "regression",
+      "classification",
+      "neural networks"
+    ],
+    "description": "Study core machine learning concepts with interactive visualizations and exercises covering regression, classification, datasets, generalization and neural networks.",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R041",
+    "title": "StatQuest: Statistics and Machine Learning",
+    "category": "Statistics",
+    "level": "Beginner",
+    "skills": [
+      "Statistics",
+      "Machine Learning",
+      "probability"
+    ],
+    "description": "Build intuition for statistics and machine learning topics including distributions, hypothesis testing, regression, trees, boosting and model evaluation.",
+    "url": "https://statquest.org/video-index/",
+    "resource_type": "Video Lessons",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R042",
+    "title": "Kaggle Learn: Intro to Machine Learning",
+    "category": "Machine Learning",
+    "level": "Beginner",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "modeling"
+    ],
+    "description": "Complete practical lessons on model fitting, validation, underfitting, overfitting, random forests and machine learning workflows.",
+    "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R043",
+    "title": "Kaggle Learn: Intermediate Machine Learning",
+    "category": "Machine Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Machine Learning",
+      "missing values",
+      "categorical variables",
+      "pipelines"
+    ],
+    "description": "Practice missing-value handling, categorical encoding, pipelines, cross-validation, XGBoost and data leakage prevention.",
+    "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R044",
+    "title": "Kaggle Learn: Data Cleaning",
+    "category": "Data Science",
+    "level": "Beginner",
+    "skills": [
+      "data cleaning",
+      "Python",
+      "pandas"
+    ],
+    "description": "Practice handling missing data, scaling and parsing dates, character encoding and inconsistent data for analytical projects.",
+    "url": "https://www.kaggle.com/learn/data-cleaning",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R045",
+    "title": "Kaggle Learn: Pandas",
+    "category": "Python",
+    "level": "Beginner",
+    "skills": [
+      "Python",
+      "pandas",
+      "data analysis"
+    ],
+    "description": "Learn to create, inspect, select, group, merge and summarize tabular data using pandas.",
+    "url": "https://www.kaggle.com/learn/pandas",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R046",
+    "title": "Kaggle Learn: Data Visualization",
+    "category": "Data Science",
+    "level": "Beginner",
+    "skills": [
+      "data visualization",
+      "Python",
+      "data analysis"
+    ],
+    "description": "Create and interpret plots for univariate, bivariate and time-series data using practical visualization exercises.",
+    "url": "https://www.kaggle.com/learn/data-visualization",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R047",
+    "title": "Google Data Analytics Certificate Resources",
+    "category": "Data Analyst",
+    "level": "Beginner",
+    "skills": [
+      "data analysis",
+      "spreadsheets",
+      "SQL",
+      "visualization"
+    ],
+    "description": "Explore foundational data analytics learning covering analytical thinking, data preparation, analysis, visualization and communicating findings.",
+    "url": "https://grow.google/certificates/data-analytics/",
+    "resource_type": "Learning Path",
+    "target_roles": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R048",
+    "title": "Microsoft Power BI Learning Paths",
+    "category": "Data Analyst",
+    "level": "Beginner",
+    "skills": [
+      "Power BI",
+      "data modeling",
+      "visualization",
+      "DAX"
+    ],
+    "description": "Learn to connect and transform data, build semantic models, create reports and dashboards and analyze data using Power BI.",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi/",
+    "resource_type": "Learning Path",
+    "target_roles": [
+      "Data Analyst",
+      "Data Scientist"
+    ]
+  },
+  {
+    "id": "R049",
+    "title": "Tableau Free Training Videos",
+    "category": "Data Analyst",
+    "level": "Beginner",
+    "skills": [
+      "Tableau",
+      "visualization",
+      "dashboards"
+    ],
+    "description": "Learn Tableau fundamentals for connecting data, building visualizations, creating dashboards and communicating analytical insights.",
+    "url": "https://www.tableau.com/learn/training",
+    "resource_type": "Training",
+    "target_roles": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R050",
+    "title": "Google Data Analytics: Case Study Practice",
+    "category": "Data Analyst",
+    "level": "Intermediate",
+    "skills": [
+      "data analysis",
+      "case studies",
+      "communication"
+    ],
+    "description": "Practice framing business questions, preparing data, analyzing findings and presenting recommendations through structured analytics case studies.",
+    "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+    "resource_type": "Case Study",
+    "target_roles": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R051",
+    "title": "Machine Learning Engineering for Production",
+    "category": "ML Engineering",
+    "level": "Advanced",
+    "skills": [
+      "ML engineering",
+      "deployment",
+      "monitoring",
+      "data pipelines"
+    ],
+    "description": "Study production machine learning concepts including data pipelines, model lifecycle, deployment, monitoring, concept drift and responsible ML systems.",
+    "url": "https://www.deeplearning.ai/courses/machine-learning-engineering-for-production-mlops/",
+    "resource_type": "Course",
+    "target_roles": [
+      "ML Engineer",
+      "Data Scientist"
+    ]
+  },
+  {
+    "id": "R052",
+    "title": "Made With ML: MLOps",
+    "category": "ML Engineering",
+    "level": "Advanced",
+    "skills": [
+      "MLOps",
+      "deployment",
+      "testing",
+      "monitoring"
+    ],
+    "description": "Learn practical machine learning engineering workflows covering design, data, model development, testing, deployment and monitoring.",
+    "url": "https://madewithml.com/",
+    "resource_type": "Guide",
+    "target_roles": [
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R053",
+    "title": "Hugging Face NLP Course",
+    "category": "NLP",
+    "level": "Intermediate",
+    "skills": [
+      "NLP",
+      "transformers",
+      "embeddings",
+      "Python"
+    ],
+    "description": "Learn transformer models, tokenizers, datasets, fine-tuning and natural language processing workflows using the Hugging Face ecosystem.",
+    "url": "https://huggingface.co/learn/nlp-course",
+    "resource_type": "Course",
+    "target_roles": [
+      "ML Engineer",
+      "Data Scientist"
+    ]
+  },
+  {
+    "id": "R054",
+    "title": "PyTorch Tutorials: Build Models",
+    "category": "Deep Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Deep Learning",
+      "Python",
+      "neural networks"
+    ],
+    "description": "Work through practical tutorials for tensors, datasets, model construction, automatic differentiation, optimization and training loops.",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+    "resource_type": "Tutorial",
+    "target_roles": [
+      "ML Engineer",
+      "Data Scientist"
+    ]
+  },
+  {
+    "id": "R055",
+    "title": "Google ML: Problem Framing",
+    "category": "Machine Learning",
+    "level": "Intermediate",
+    "skills": [
+      "Machine Learning",
+      "problem framing",
+      "evaluation"
+    ],
+    "description": "Learn to translate business problems into machine learning objectives, define labels, establish baselines and choose appropriate evaluation metrics.",
+    "url": "https://developers.google.com/machine-learning/problem-framing",
+    "resource_type": "Guide",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R056",
+    "title": "Machine Learning System Design Interview Guide",
+    "category": "System Design",
+    "level": "Advanced",
+    "skills": [
+      "Machine Learning",
+      "system design",
+      "interviews"
+    ],
+    "description": "Prepare for ML system design discussions covering problem formulation, data, features, training, inference, scalability and monitoring trade-offs.",
+    "url": "https://www.educative.io/courses/machine-learning-system-design",
+    "resource_type": "Course",
+    "target_roles": [
+      "ML Engineer",
+      "Data Scientist"
+    ]
+  },
+  {
+    "id": "R057",
+    "title": "Data Science Interview Preparation on Kaggle",
+    "category": "Interview Preparation",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "interviews",
+      "projects"
+    ],
+    "description": "Use practical data science learning exercises and competitions to prepare for problem solving, model development and communicating analytical results.",
+    "url": "https://www.kaggle.com/learn",
+    "resource_type": "Learning Collection",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R058",
+    "title": "Behavioral Interview Question Practice",
+    "category": "Interview Preparation",
+    "level": "Intermediate",
+    "skills": [
+      "interviews",
+      "behavioral",
+      "communication"
+    ],
+    "description": "Prepare structured examples for teamwork, conflict resolution, ownership, ambiguity and impact using evidence-based interview responses.",
+    "url": "https://www.themuse.com/advice/behavioral-interview-questions-answers-examples",
+    "resource_type": "Guide",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R059",
+    "title": "LeetCode Top Interview 150",
+    "category": "Coding Practice",
+    "level": "Advanced",
+    "skills": [
+      "coding interviews",
+      "DSA",
+      "problem solving"
+    ],
+    "description": "Practice a curated set of coding interview problems across arrays, strings, hash maps, trees, graphs, dynamic programming and other data structures.",
+    "url": "https://leetcode.com/studyplan/top-interview-150/",
+    "resource_type": "Coding Interview Practice",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R060",
+    "title": "GeeksforGeeks Placement Preparation",
+    "category": "General Placement",
+    "level": "Intermediate",
+    "skills": [
+      "aptitude",
+      "DSA",
+      "interviews",
+      "problem solving"
+    ],
+    "description": "Prepare for placement assessments with aptitude, data structures, algorithms, programming and interview practice material.",
+    "url": "https://www.geeksforgeeks.org/placements-gq/",
+    "resource_type": "Placement Learning Collection",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R061",
+    "title": "OpenIntro Statistics Textbook",
+    "category": "Statistics",
+    "level": "Intermediate",
+    "skills": [
+      "Statistics",
+      "probability",
+      "inference"
+    ],
+    "description": "Study descriptive statistics, probability, sampling distributions, confidence intervals, hypothesis tests and regression using an open textbook.",
+    "url": "https://www.openintro.org/book/os/",
+    "resource_type": "Open Textbook",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R062",
+    "title": "Scikit-learn Model Selection Guide",
+    "category": "Machine Learning",
+    "level": "Advanced",
+    "skills": [
+      "Machine Learning",
+      "cross-validation",
+      "hyperparameter tuning"
+    ],
+    "description": "Learn cross-validation, hyperparameter search, model selection, validation curves and evaluation practices using scikit-learn.",
+    "url": "https://scikit-learn.org/stable/model_selection.html",
+    "resource_type": "Documentation",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R063",
+    "title": "Pandas User Guide",
+    "category": "Python",
+    "level": "Advanced",
+    "skills": [
+      "Python",
+      "pandas",
+      "data manipulation"
+    ],
+    "description": "Reference advanced pandas topics including indexing, multi-indexing, reshaping, groupby, time series, performance and scaling to large datasets.",
+    "url": "https://pandas.pydata.org/docs/user_guide/",
+    "resource_type": "Documentation",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R064",
+    "title": "NumPy Quickstart and User Guide",
+    "category": "Python",
+    "level": "Intermediate",
+    "skills": [
+      "Python",
+      "NumPy",
+      "numerical computing"
+    ],
+    "description": "Practice array creation, indexing, broadcasting, vectorized computation and numerical operations used in scientific Python.",
+    "url": "https://numpy.org/doc/stable/user/quickstart.html",
+    "resource_type": "Documentation",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R065",
+    "title": "Google Technical Writing Courses",
+    "category": "Verbal Ability",
+    "level": "Intermediate",
+    "skills": [
+      "communication",
+      "technical writing",
+      "documentation"
+    ],
+    "description": "Improve clear technical communication, structured explanations and concise writing useful for interviews and collaborative engineering work.",
+    "url": "https://developers.google.com/tech-writing",
+    "resource_type": "Course",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer",
+      "General Placement"
+    ]
+  },
+  {
+    "id": "R066",
+    "title": "Interview Query: Data Science Interview Practice",
+    "category": "Interview Preparation",
+    "level": "Advanced",
+    "skills": [
+      "Data Science",
+      "SQL",
+      "statistics",
+      "interviews"
+    ],
+    "description": "Practice data science interview questions covering SQL, statistics, machine learning, analytics and product-oriented problem solving.",
+    "url": "https://www.interviewquery.com/",
+    "resource_type": "Practice Platform",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R067",
+    "title": "Customer Churn Prediction Project",
+    "category": "Projects",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "classification",
+      "feature engineering",
+      "model evaluation"
+    ],
+    "description": "Build an end-to-end churn prediction project: define churn, explore customer attributes, clean data, engineer features, train classification models, evaluate precision and recall, and explain retention actions. Dataset: IBM Telco Customer Churn.",
+    "url": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+    "resource_type": "Hands-on Project",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R068",
+    "title": "Credit Risk Prediction Project",
+    "category": "Projects",
+    "level": "Advanced",
+    "skills": [
+      "Data Science",
+      "classification",
+      "imbalanced data",
+      "model interpretation"
+    ],
+    "description": "Develop a credit-risk model using applicant and loan attributes. Address missing values and class imbalance, compare baseline and tree-based models, evaluate ROC-AUC and precision-recall, and discuss fairness and business costs. Dataset: Give Me Some Credit.",
+    "url": "https://www.kaggle.com/c/GiveMeSomeCredit",
+    "resource_type": "Hands-on Project",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R069",
+    "title": "Customer Segmentation Project",
+    "category": "Projects",
+    "level": "Intermediate",
+    "skills": [
+      "Data Science",
+      "unsupervised learning",
+      "clustering",
+      "visualization"
+    ],
+    "description": "Create customer segments from transactional behaviour. Perform exploratory analysis, scaling, clustering, choose cluster counts, profile segments and translate findings into marketing actions. Dataset: Online Retail II.",
+    "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "resource_type": "Hands-on Project",
+    "target_roles": [
+      "Data Scientist",
+      "Data Analyst"
+    ]
+  },
+  {
+    "id": "R070",
+    "title": "Retail Demand Forecasting Project",
+    "category": "Projects",
+    "level": "Advanced",
+    "skills": [
+      "Data Science",
+      "time series",
+      "forecasting",
+      "feature engineering"
+    ],
+    "description": "Build a time-series forecasting workflow for retail demand. Establish a naive baseline, create calendar and lag features, use time-aware validation, compare forecasting models and explain forecast error. Dataset: Store Sales – Time Series Forecasting.",
+    "url": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting",
+    "resource_type": "Hands-on Project",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  },
+  {
+    "id": "R071",
+    "title": "Movie Recommendation System Project",
+    "category": "Projects",
+    "level": "Advanced",
+    "skills": [
+      "Data Science",
+      "recommendation systems",
+      "collaborative filtering"
+    ],
+    "description": "Build a recommender using user-item ratings. Explore sparsity, implement popularity and collaborative-filtering baselines, evaluate ranking quality and discuss cold-start behaviour. Dataset: MovieLens latest-small.",
+    "url": "https://grouplens.org/datasets/movielens/latest/",
+    "resource_type": "Hands-on Project",
+    "target_roles": [
+      "Data Scientist",
+      "ML Engineer"
+    ]
+  }
+]
