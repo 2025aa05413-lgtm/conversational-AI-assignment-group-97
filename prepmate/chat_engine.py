@@ -190,7 +190,8 @@ FOLLOW_UP_PATTERNS = [
     r"^(?:can you )?suggest (?:some )?(?:advanced|beginner|intermediate) (?:ones|resources)\b",
     r"^give me (?:some )?(?:more|another)",
     r"^more (?:resources|examples|options)\b", r"^another (?:set|few|one)\b",
-    r"\b(those|these|ones|them)\b", r"^same for\b"
+    r"\b(those|these|ones|them)\b", r"^same for\b",
+    r"^show me (?:some )?more\b",
 ]
 
 def is_follow_up(message):
